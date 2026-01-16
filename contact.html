@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">SimpleSite</div>
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <label for="menu-toggle" class="menu-icon">☰</label>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>Contact Us</h1>
+        <div class="content-box">
+            <div class="text-content">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach out to us with any questions about our simple website example.</p>
+                <p>This is a demonstration contact page with a simple form and contact information.</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Contact image">
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <p>Email: info@simplesite.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Web Street, Internet City</p>
+                <p>Hours: Monday-Friday, 9am-5pm</p>
+            </div>
+            
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Simple Website. All rights reserved.</p>
+            <p>This is a simple multi-page website example.</p>
+        </div>
+    </footer>
+</body>
+</html>
